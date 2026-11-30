@@ -1,4 +1,4 @@
-#profile-title: omni_vpn8
+#profile-title: 🥞OMNI_VPN🩸
 #profile-update-interval: 1
 #announce: omni_vpn8
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@212.41.7.34:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=finmicro2.digritallol.com&pbk=5iUiQWSu2VACMcC7OcmcEFpMR1-rkXAsVMabGJ9PUU4&sid=6836094a085ede98&fp=edge&encryption=none#%D0%9E%D0%BC%D0%BD%D0%B8%20%D0%92%D0%9F%D0%9D%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20212.41.7.34
